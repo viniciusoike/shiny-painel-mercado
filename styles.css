@@ -22,10 +22,10 @@
   --ekio-stone-300: #B4B0AB;
   --ekio-orange-400: #D3742A;
   --ekio-orange-500: #B15400;
-  --ekio-linen: #F2EDE2;
+  --ekio-sunk: #F3EFE4; /* basic.sunk */
 
-  --ekio-paper: #FBFBF6;
-  --ekio-paper-raised: #FFFFFB;
+  --ekio-paper: #FBFBF6; /* basic.offwhite */
+  --ekio-card: #FFFFFC; /* basic.card */
   --ekio-ink: var(--ekio-blue-900);
   --ekio-ink-2: var(--ekio-gray-700);
   --ekio-ink-3: var(--ekio-gray-500);
@@ -322,7 +322,7 @@ a {
 
 .kpi-lead {
   flex: 1 1 240px;
-  background: var(--ekio-linen);
+  background: var(--ekio-sunk);
 }
 
 .kpi-ledger {
@@ -529,7 +529,7 @@ a {
   font-size: 13px;
   border-color: var(--ekio-stone-300);
   border-radius: 2px;
-  background: var(--ekio-paper-raised);
+  background: var(--ekio-card);
   box-shadow: none;
 }
 
@@ -551,7 +551,7 @@ a {
   display: inline-flex;
   border: 1px solid var(--ekio-stone-300);
   border-radius: 2px;
-  background: var(--ekio-paper-raised);
+  background: var(--ekio-card);
 }
 
 .filter-chips .shiny-options-group > .radio-inline {
@@ -605,7 +605,7 @@ a {
   font-size: 13px;
   border-color: var(--ekio-stone-300);
   border-radius: 2px;
-  background: var(--ekio-paper-raised);
+  background: var(--ekio-card);
   box-shadow: none;
 }
 
@@ -620,7 +620,7 @@ a {
   margin: 2px 4px 2px 0;
   padding: 1px 6px;
   border-radius: 0;
-  background: var(--ekio-linen);
+  background: var(--ekio-sunk);
   color: var(--ekio-ink);
 }
 
@@ -673,7 +673,7 @@ a {
 }
 
 .card.chart-plate[data-full-screen="true"] {
-  --bs-card-bg: var(--ekio-paper-raised);
+  --bs-card-bg: var(--ekio-card);
   padding: 0 24px 16px;
 }
 
@@ -719,7 +719,7 @@ a {
 }
 
 .mini-table tbody tr:hover {
-  background: var(--ekio-linen);
+  background: var(--ekio-sunk);
 }
 
 .mini-table tr:last-child td {
