@@ -6,9 +6,10 @@ name: Refresh data cache
 # R/_setup.R's SEED_DIR). A push here triggers Connect Cloud's own
 # git-linked auto-redeploy; this workflow does not talk to Connect Cloud.
 
+# The weekly schedule is off because the dashboard moved to
+# https://painel.ekio.io and app.R only forwards visitors.
+
 on:
-  schedule:
-    - cron: "0 6 * * 1" # every Monday 06:00 UTC
   workflow_dispatch: {}
 
 permissions:
